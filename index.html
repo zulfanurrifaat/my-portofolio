@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Pribadi Zulfa Nurrifa'at, S.Kom - Fresh Graduate S1 Sistem Informasi, fokus pada Software Development dan IT Support. Lihat skill, pengalaman, dan project saya di sini.">
+  <title>Zulfa Nurrifa'at, S.Kom | Personal Portfolio</title>
+  
+  <!-- FontAwesome for general icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="logo">Zulfa Nurrifa'at</a>
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#projects" class="nav-link">Photo</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="reveal">
+    <div class="hero-content">
+      <p class="hero-subtitle">Welcome to My Space</p>
+      <h1>My Portfolio</h1>
+      <p class="hero-presenter">Presented by: <span>Zulfa Nurrifa'at, S.Kom</span></p>
+      <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+        <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+        <a href="#about" class="btn btn-secondary"><i class="fa-solid fa-user"></i> Learn More</a>
+      </div>
+    </div>
+    <div class="hero-image-wrapper">
+      <div class="hero-image-container">
+        <img src="photo_profile.jpg" alt="Zulfa Nurrifa'at" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2>About Me</h2>
+      </div>
+      <div id="about-content">
+        <div class="about-info-col">
+          <div class="bio-card">
+            <p class="bio-text">
+              Fresh Graduate S1 Sistem Informasi dengan IPK 3,60. Memiliki pengalaman melalui program magang sebagai Programmer Aplikasi dan IT Support di PDAM Tirta Wijaya Cilacap, serta pengalaman sebagai Asisten Trainer Digital Marketing di PT Pertamina Patra Niaga Unit IV Cilacap. Memiliki kemampuan dalam pemrograman dasar aplikasi berbasis Android menggunakan Flutter, desain UI/UX menggunakan Figma, dukungan teknis IT dasar, pengelolaan sistem informasi digital, serta terbiasa menggunakan tools digital. Berpengalaman dalam kerja tim, komunikasi, problem solving, dan pengembangan solusi digital yang mendukung kebutuhan operasional. Siap berkontribusi dan mengembangkan diri pada bidang Teknologi Informasi, khususnya Software Development dan IT Support.
+            </p>
+          </div>
+          <div class="education-card" style="margin-top: 30px;">
+            <h3>Education</h3>
+            <div class="edu-item" style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap;">
+              <img src="unugha_logo.png" alt="UNUGHA Logo" style="height: 55px; width: auto; object-fit: contain; border-radius: 4px; background: rgba(255,255,255,0.05); padding: 5px; border: 1px solid var(--border);">
+              <div>
+                <h4>Universitas Nahdlatul Ulama Al Ghazali Cilacap (UNUGHA)</h4>
+                <p class="edu-major">S1 Sistem Informasi | IPK 3.61 / 4.00</p>
+                <p class="edu-period"><i class="fa-solid fa-calendar-days"></i> 2021 - 2026</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-col">
+          <div class="about-image-card">
+            <img src="photo_working.png" alt="Zulfa Nurrifa'at, S.Kom" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Toolset Section -->
+  <section id="skills" class="reveal">
+    <div class="section-header">
+      <h2>Skills & Toolset</h2>
+    </div>
+    <div class="skills-container">
+      <!-- Tech Stack -->
+      <div class="skill-category">
+        <h3>Tech Stack</h3>
+        <div class="skills-image-container">
+          <img src="tech_stack.png" alt="Tech Stack (Flutter, Dart, GetX)" style="max-height: 80px; width: auto; object-fit: contain; display: block;" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Development Tools -->
+      <div class="skill-category">
+        <h3>Development Tools</h3>
+        <div class="skills-image-container">
+          <img src="dev_tools.png" alt="Development Tools (VS Code, GitHub)" style="max-height: 80px; width: auto; object-fit: contain; display: block;" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Design & Editing Tools -->
+      <div class="skill-category">
+        <h3>Design & Editing Tools</h3>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/canva/22d3ee" alt="Canva" loading="lazy">
+            <span>Canva</span>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/figma/22d3ee" alt="Figma" loading="lazy">
+            <span>Figma</span>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/coreldraw/22d3ee" alt="CorelDRAW" loading="lazy">
+            <span>CorelDRAW</span>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/capcut/22d3ee" alt="CapCut" loading="lazy">
+            <span>CapCut</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Microsoft Office -->
+      <div class="skill-category">
+        <h3>Microsoft Office</h3>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/microsoftword/22d3ee" alt="Word" loading="lazy">
+            <span>Word</span>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/microsoftexcel/22d3ee" alt="Excel" loading="lazy">
+            <span>Excel</span>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/microsoftpowerpoint/22d3ee" alt="PowerPoint" loading="lazy">
+            <span>PowerPoint</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Google Workspace -->
+      <div class="skill-category">
+        <h3>Google Workspace</h3>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/googledrive/22d3ee" alt="Drive" loading="lazy">
+            <span>Drive</span>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/gmail/22d3ee" alt="Gmail" loading="lazy">
+            <span>Gmail</span>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/googlemeet/22d3ee" alt="Meet" loading="lazy">
+            <span>Meet</span>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/googledocs/22d3ee" alt="Docs" loading="lazy">
+            <span>Docs</span>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.simpleicons.org/googlesheets/22d3ee" alt="Sheets" loading="lazy">
+            <span>Sheets</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="skill-category">
+        <h3>Soft Skills</h3>
+        <div class="soft-skills-wrapper">
+          <span class="badge">Communication</span>
+          <span class="badge">Leadership</span>
+          <span class="badge">Teamwork</span>
+          <span class="badge">Problem Solving</span>
+          <span class="badge">Adaptability</span>
+          <span class="badge">Responsibility</span>
+          <span class="badge">Team Management</span>
+        </div>
+      </div>
+
+      <!-- Languages -->
+      <div class="skill-category">
+        <h3>Languages</h3>
+        <div class="lang-grid">
+          <div class="lang-card">
+            <h4>Indonesian</h4>
+            <p>Native / Bilingual Proficiency</p>
+          </div>
+          <div class="lang-card">
+            <h4>English</h4>
+            <p>Basic - Actively Improving</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Organization Section -->
+  <section id="experience" class="reveal">
+    <div class="section-header">
+      <h2>Experience</h2>
+    </div>
+    
+    <h3 style="margin-bottom: 25px; color: var(--text-main); font-size: 1.5rem; text-align: center;">Work Experience</h3>
+    <div class="timeline" style="margin-bottom: 60px;">
+      <!-- Experience 1 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div class="timeline-title">
+              <h3>Programmer Aplikasi & IT Support</h3>
+              <h4>PDAM Tirta Wijaya Cilacap (Magang)</h4>
+            </div>
+            <span class="timeline-period">Nov - Des 2024</span>
+          </div>
+          <div class="timeline-body">
+            <ul>
+              <li>Menganalisis kebutuhan pengguna sebelum perancangan aplikasi.</li>
+              <li>Berhasil merancang dan mengembangkan aplikasi ticketing pengaduan pegawai berbasis Android menggunakan Framework Flutter dan bahasa pemrograman Dart.</li>
+              <li>Mendukung operasional dan kebutuhan teknis pegawai di PDAM Tirta Wijaya Cilacap.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience 2 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div class="timeline-title">
+              <h3>Asisten Trainer Workshop Digital Marketing</h3>
+              <h4>PT Pertamina Patra Niaga Unit IV Cilacap</h4>
+            </div>
+            <span class="timeline-period">Oktober 2023</span>
+          </div>
+          <div class="timeline-body">
+            <ul>
+              <li>Mendukung kegiatan workshop digital marketing untuk UMKM yang diselenggarakan PT Pertamina Patra Niaga Unit IV FT Lomanis Cilacap.</li>
+              <li>Membuat materi tutorial penggunaan Canva sebagai alat editing untuk mendukung promosi bagi UMKM.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin-bottom: 25px; color: var(--text-main); font-size: 1.5rem; text-align: center;">Organizational Experience</h3>
+    <div class="timeline">
+      <!-- Org Experience -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div class="timeline-title">
+              <h3>Ketua Divisi Media & Informasi</h3>
+              <h4>Himpunan Mahasiswa Sistem Informasi (HMPSSI)</h4>
+            </div>
+            <span class="timeline-period">Des 2022 - Jan 2024</span>
+          </div>
+          <div class="timeline-body">
+            <ul>
+              <li>Mengkoordinir pengelolaan Sosial Media dan Website himpunan.</li>
+              <li>Mengkoordinir pembuatan banner, pamflet dan sertifikat event.</li>
+              <li>Menjadi koordinator divisi dekorasi dan dokumentasi pada event Techworld HMPSSI.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="reveal">
+    <div class="section-header">
+      <h2>Projects</h2>
+    </div>
+
+    <!-- App Projects -->
+    <div style="margin-bottom: 80px;">
+      <h3 style="font-size: 1.8rem; margin-bottom: 15px; color: var(--accent);">App Development</h3>
+      <p class="app-project-desc">Aplikasi dibuat dengan menggunakan Framework Flutter dan bahasa pemrograman Dart, serta menggunakan State Management GetX.</p>
+      
+      <div class="apps-grid">
+        <!-- App 1 -->
+        <div class="phone-mockup">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-header">
+                <span>09:41</span>
+                <span><i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-three-quarters"></i></span>
+              </div>
+              <div class="phone-content">
+                <div class="phone-icon-box">
+                  <i class="fa-solid fa-calendar-check"></i>
+                </div>
+                <h4>Presensi Apps</h4>
+                <p>Modern attendance tracking platform built for quick check-ins.</p>
+              </div>
+              <div class="phone-footer-bar"></div>
+            </div>
+          </div>
+          <div class="phone-info">
+            <h3>Presensi Apps</h3>
+            <p>Flutter, Dart, GetX</p>
+          </div>
+        </div>
+
+        <!-- App 2 -->
+        <div class="phone-mockup">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-header">
+                <span>09:41</span>
+                <span><i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-three-quarters"></i></span>
+              </div>
+              <div class="phone-content">
+                <div class="phone-icon-box">
+                  <i class="fa-solid fa-qrcode"></i>
+                </div>
+                <h4>QR Scanner Apps</h4>
+                <p>Fast and reliable QR Code scanner and generator utility.</p>
+              </div>
+              <div class="phone-footer-bar"></div>
+            </div>
+          </div>
+          <div class="phone-info">
+            <h3>QR Scanner Apps</h3>
+            <p>Flutter, Dart, GetX</p>
+          </div>
+        </div>
+
+        <!-- App 3 -->
+        <div class="phone-mockup">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-header">
+                <span>09:41</span>
+                <span><i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-three-quarters"></i></span>
+              </div>
+              <div class="phone-content">
+                <div class="phone-icon-box">
+                  <i class="fa-solid fa-ticket-simple"></i>
+                </div>
+                <h4>Ticketing Pengaduan</h4>
+                <p>Employee ticketing system designed for PDAM Tirta Wijaya Cilacap.</p>
+              </div>
+              <div class="phone-footer-bar"></div>
+            </div>
+          </div>
+          <div class="phone-info">
+            <h3>Ticketing Pengaduan Apps</h3>
+            <p>Flutter, Dart, GetX</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Design Projects -->
+    <div style="margin-bottom: 80px;">
+      <h3 style="font-size: 1.8rem; margin-bottom: 30px; color: var(--accent);">Graphic Design</h3>
+      <div class="design-grid">
+        <!-- Design 1 -->
+        <div class="design-card">
+          <div class="design-image-box">
+            <img src="poster_mikrab.jpg" alt="Poster Mikrab" loading="lazy">
+            <div class="design-overlay">
+              <i class="fa-solid fa-image"></i>
+              <p>Poster "Mikrab"</p>
+            </div>
+          </div>
+          <div class="design-info">
+            <h3>Poster "Mikrab"</h3>
+            <p>Himpunan Mahasiswa Sistem Informasi (HMPSSI)</p>
+          </div>
+        </div>
+
+        <!-- Design 2 -->
+        <div class="design-card">
+          <div class="design-image-box">
+            <img src="poster_ml.jpg" alt="Poster Turnamen ML" loading="lazy">
+            <div class="design-overlay">
+              <i class="fa-solid fa-gamepad"></i>
+              <p>Poster Turnamen ML</p>
+            </div>
+          </div>
+          <div class="design-info">
+            <h3>Poster Turnamen Mobile Legends</h3>
+            <p>Event Promotional Graphics</p>
+          </div>
+        </div>
+
+        <!-- Design 3 -->
+        <div class="design-card">
+          <div class="design-image-box">
+            <img src="branding_techworld.jpg" alt="Branding Techworld 2023" loading="lazy">
+            <div class="design-overlay">
+              <i class="fa-solid fa-palette"></i>
+              <p>Branding "Techworld 2023"</p>
+            </div>
+          </div>
+          <div class="design-info">
+            <h3>Branding "Techworld 2023"</h3>
+            <p>HMPSSI Major Event Identity</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- IoT Projects -->
+    <div>
+      <h3 style="font-size: 1.8rem; margin-bottom: 30px; color: var(--accent);">IoT Engineering</h3>
+      <div class="iot-container">
+        <div class="iot-details">
+          <div class="iot-meta">
+            <h3>Control Lampu via WiFi menggunakan NodeMCU</h3>
+            <p>Control lampu via wifi menggunakan NodeMCU adalah project sistem kontrol yang memungkinkan pengguna mengendalikan lampu secara nirkabel melalui koneksi jaringan Wi-Fi.</p>
+            
+            <div class="iot-specs">
+              <h4>Alat & Bahan</h4>
+              <ul>
+                <li>NodeMCU ESP8266 (Arduino IDE programmed)</li>
+                <li>Breadboard & Kabel Jumper</li>
+                <li>Lampu LED</li>
+                <li>Jaringan Wi-Fi</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="iot-benefit">
+            <h4>Manfaat Project</h4>
+            <p>Dengan menggunakan NodeMCU untuk mengontrol lampu melalui Wi-Fi, kita dapat mencapai pengendalian yang mudah, fleksibilitas dalam pengaturan lampu, dan kemampuan untuk mengotomatiskan operasi lampu.</p>
+          </div>
+        </div>
+        
+        <div class="iot-visual">
+          <!-- Light bulb icon linking to dynamic interactive JavaScript behavior -->
+          <i class="fa-solid fa-lightbulb iot-lamp" id="iot-lamp-device"></i>
+          
+          <svg class="circuit-board" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+            <!-- Decorative circuit lines -->
+            <path class="circuit-path" id="circuit-line-1" d="M10,50 L50,50 L80,20 L120,20 L150,50 L190,50" />
+            <path class="circuit-path" id="circuit-line-2" d="M10,80 L60,80 L90,50 L140,50 L170,80 L190,80" />
+          </svg>
+          
+          <button class="btn btn-primary iot-btn" id="iot-toggle-btn">Toggle Switch</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates" class="reveal">
+    <div class="section-header">
+      <h2>Certificates</h2>
+    </div>
+    
+    <div class="cert-grid">
+      <!-- Cert 1 -->
+      <div class="cert-card">
+        <div class="cert-thumb">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="cert-body">
+          <h3>Praktek Kerja Lapangan - PDAM Tirta Wijaya Cilacap</h3>
+          <span class="cert-badge">Internship</span>
+        </div>
+      </div>
+
+      <!-- Cert 2 -->
+      <div class="cert-card">
+        <div class="cert-thumb">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="cert-body">
+          <h3>AKMAKOM Training Center</h3>
+          <span class="cert-badge">Professional Training</span>
+        </div>
+      </div>
+
+      <!-- Cert 3 -->
+      <div class="cert-card">
+        <div class="cert-thumb">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="cert-body">
+          <h3>Ghazali Career Center Workshop - UNUGHA</h3>
+          <span class="cert-badge">Career Workshop</span>
+        </div>
+      </div>
+
+      <!-- Cert 4 -->
+      <div class="cert-card">
+        <div class="cert-thumb">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="cert-body">
+          <h3>LKP ESA English Stars Academy (TOEFL-Like Score: 520)</h3>
+          <span class="cert-badge">Language Proficiency</span>
+        </div>
+      </div>
+
+      <!-- Cert 5 -->
+      <div class="cert-card">
+        <div class="cert-thumb">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="cert-body">
+          <h3>Sertifikat Apresiasi Koordinator Divisi Dekorasi & Dokumentasi - Techworld 2023</h3>
+          <span class="cert-badge">Appreciation</span>
+        </div>
+      </div>
+
+      <!-- Cert 6 -->
+      <div class="cert-card">
+        <div class="cert-thumb">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="cert-body">
+          <h3>Trust Training Partners - Applied Microsoft Office</h3>
+          <span class="cert-badge">Office Productivity</span>
+        </div>
+      </div>
+
+      <!-- Cert 7 -->
+      <div class="cert-card">
+        <div class="cert-thumb">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="cert-body">
+          <h3>Sertifikat Panitia Seminar Digital Marketing (Sertifikat 1)</h3>
+          <span class="cert-badge">Committee</span>
+        </div>
+      </div>
+
+      <!-- Cert 8 -->
+      <div class="cert-card">
+        <div class="cert-thumb">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="cert-body">
+          <h3>Sertifikat Panitia Seminar Digital Marketing (Sertifikat 2)</h3>
+          <span class="cert-badge">Committee</span>
+        </div>
+      </div>
+
+      <!-- Cert 9 -->
+      <div class="cert-card">
+        <div class="cert-thumb">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="cert-body">
+          <h3>Coursera - Fine Tune BERT for Text Classification with TensorFlow</h3>
+          <span class="cert-badge">TensorFlow / AI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="reveal">
+    <div class="section-header">
+      <h2>Contact</h2>
+    </div>
+    
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3 style="font-size: 1.8rem; color: var(--accent); margin-bottom: 10px;">Contact Me</h3>
+        <p style="margin-bottom: 20px;">Silakan hubungi saya melalui jalur kontak di bawah ini. Saya akan merespon secepat mungkin.</p>
+        
+        <!-- Phone -->
+        <a href="tel:089522047283" class="contact-method">
+          <div class="contact-icon">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div class="contact-text">
+            <h4>Telepon</h4>
+            <p>0895-2204-7283</p>
+          </div>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:zulfanurrifaat@gmail.com" class="contact-method">
+          <div class="contact-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div class="contact-text">
+            <h4>Email</h4>
+            <p>zulfanurrifaat@gmail.com</p>
+          </div>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/zulfanurrifaat" target="_blank" rel="noopener noreferrer" class="contact-method">
+          <div class="contact-icon">
+            <i class="fa-brands fa-github"></i>
+          </div>
+          <div class="contact-text">
+            <h4>GitHub</h4>
+            <p>github.com/zulfanurrifaat</p>
+          </div>
+        </a>
+      </div>
+      
+      <div class="contact-card-art">
+        <i class="fa-solid fa-paper-plane"></i>
+        <h3>Let's Collaborate!</h3>
+        <p>Terbuka untuk kesempatan kerja sama di bidang Software Development dan IT Support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-logo">Zulfa<span>.</span></div>
+    <div class="footer-thankyou">Thank You</div>
+    <p>&copy; 2026 Zulfa Nurrifa'at. All Rights Reserved. Built with passion using vanilla tech.</p>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
